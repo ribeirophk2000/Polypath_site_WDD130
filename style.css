@@ -38,7 +38,7 @@ header {
 .row span {
     color: #FFFBF5;
 }
-a {
+ header a {
     text-decoration: none;
     color: #FFFBF5;
     font-size: 1.1em;
@@ -53,6 +53,14 @@ footer {
     font-weight: 25;
     font-size: .75em;
 }
+body {
+    max-width: 1000px;
+    margin: 0 auto;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    background-color: #e1d5b8;
+}
 .middle {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -60,32 +68,59 @@ footer {
 }
 .middle img {
     margin: 0 auto;
+    width: 450px;
+    /* justify-content: right; */
+    align-items: right;
     grid-column: 2/3;
     grid-row: 1/-1;
+    margin-top: 25px;
+    border-radius: 10px;
 }
 .middle h1, .middle p, .middle a {
     grid-column: 1/2;
     grid-row: 1/-1;
-    margin: 0 auto;
+    margin: 150px auto;
 }
 .middle h1 {
-    margin-top: 50px;
+    margin-top: 150px auto;
+    color: #0B5058;
+    font-size: 30px;
+    align-items: center;
 }
 .middle p {
-    margin-top: 150px;
+    margin: 250px auto;
+    align-items: center;
+    color: #0B5058;
 }
 .middle a {
-    margin-top: 250px;
+    text-decoration: none;
+    color: #FFFBF5;
+    margin-top: 300px;
+    background-color: #0B5058;
+    padding: 10px;
+    margin: 300px auto;
+    border-radius: 10px;
+    width: 80%;
+    text-align: center;
+    /* align-items: center; */
 }
 .sectiontwo {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 100px 1fr 1fr;
+    grid-template-rows: 100px 1fr 50px;
+    color: #0B5058;
+    /* border-radius: 20px; */
+    gap: 10px;
+    margin-bottom: 5px;
 }
 .sectiontwo h1 {
     grid-column: 1/-1;
     grid-row: 1/2;
     text-align: center;
+}
+.sectiontwo img {
+    width: 100%;
+    border-radius: 15px;
 }
 .img1 {
     grid-column: 1/2;
@@ -119,4 +154,25 @@ footer {
     grid-row: 3/4;
     margin: 0 auto;
     margin-top: 10px;
+}
+.bottom {
+    padding: 20px;
+    background-color: tan;
+    color: #0B5058;
+    text-align: center;
+    border-radius: 10px;
+}
+.bottom h1 {
+    font-size: 30px;
+}
+.bottom p{
+    font-size: 20px;
+}
+.bottom a {
+    background-color: #F5A06D;
+    padding: 10px;
+    text-decoration: none;
+    color: #0B5058;
+    border-radius: 10px;
+    
 }
